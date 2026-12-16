@@ -1,0 +1,14 @@
+config.json
+olx-auth.json
+state/
+reviews/
+markdown-cvs/
+cvs/
+c1chunks/
+*.pdf
+*.png
+*.log
+__pycache__/
+.venv/
+olx-*-offers.json
+prompt-*.txt

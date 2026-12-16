@@ -1,0 +1,52 @@
+{
+  "search": {
+    "location": "Warsaw",
+    "keywords": [],
+    "remote_ok": true,
+    "max_offers": 25,
+    "olx_jobs_url": "https://www.olx.pl/praca/warszawa/"
+  },
+  "candidate": {
+    "name": "Your Name",
+    "cv_folder": "./cvs",
+    "markdown_folder": "./markdown-cvs",
+    "default_cv": "./cvs/default_cv.pdf",
+    "default_cv_markdown": "./markdown-cvs/default_cv.md",
+    "certificates": [
+      "./cvs/certificate_en.pdf"
+    ],
+    "certificate_markdown": [],
+    "portfolio": "./cvs/portfolio_links.txt"
+  },
+  "application": {
+    "mode": "review_first",
+    "languages": [
+      "pl",
+      "en"
+    ],
+    "never_submit_without_approval": true
+  },
+  "profiles": {
+    "content": {
+      "keywords": [
+        "content creator",
+        "social media",
+        "video",
+        "marketing"
+      ],
+      "cv": "./cvs/content_cv.pdf",
+      "cv_markdown": "./markdown-cvs/content_cv.md"
+    },
+    "it": {
+      "keywords": [
+        "IT",
+        "support",
+        "helpdesk",
+        "junior",
+        "administrator"
+      ],
+      "cv": "./cvs/it_cv.pdf",
+      "cv_markdown": "./markdown-cvs/it_cv.md"
+    }
+  }
+}
